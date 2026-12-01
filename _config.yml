@@ -1,0 +1,6 @@
+title: "Developer Roadmap: AI Engineer 2027 - Step-by-Step Path to Build LLM Apps, RAG and AI Agents"
+description: "Developer roadmap for AI engineers in 2027: a step-by-step path with a Mermaid diagram, free resources and checkpoint projects for LLM APIs, prompt and context engineering, RAG, evals, AI agents, MCP, fine-tuning, production and AI security."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
